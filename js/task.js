@@ -14,13 +14,26 @@ console.log(stringEmail);
 
 //С помощью js поставьте галочку в checkbox.
 
-
+const checkbox = document.querySelector('#remember');
+checkbox.checked = true;
 
 //С помощью js измените текст кнопки на «Войти».
+
+const btn = document.querySelector('#btn').value = "Войти";
 
 //Задание 3
 //С помощью js создайте на странице новый элемент – ссылку с нестандартным hover-эффектом, 
 // текстом «ссылка на сайт». При клике на ссылку открывается сайт нашего вуза в соседней вкладке браузера.
+
+const container = document.querySelector('.content');
+let link = document.createElement('a'); //создание ссылки
+link.classList.add('linkSite');
+console.log(link.getAttribute('href'));
+link.setAttribute('href', 'https://midis.ru/')
+link.setAttribute('target', '_blank');
+link.textContent = "ссылка на сайт";
+container.append(link);
+
 
 //Задание 4
 //1.Создайте любым способом (без js) svg-изображение, примерно, как на рисунке справа. 
