@@ -38,4 +38,13 @@ container.append(link);
 //Задание 4
 //1.Создайте любым способом (без js) svg-изображение, примерно, как на рисунке справа. 
 //2.Сверстайте кнопку с текстом Пуск.
-//3.С помощью js реализуйте функционал – при клике на кнопку шарик начинает подниматься вверх.
+//3. при клике на кнопку шарик начинает подниматься вверх.
+const move = document.querySelector('.start')
+move.addEventListener('click', function(event)
+{
+    event.preventDefault();
+    const svg = document.querySelector('g');
+    svg.classList.remove('barabashka');
+    svg.classList.add('barabashka');
+    console.log(svg);
+});

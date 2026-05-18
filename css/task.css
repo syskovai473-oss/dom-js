@@ -1,0 +1,116 @@
+/* .block{
+    width: 1000px;
+    height: 200px;
+    margin: 50px;
+    background: aqua;
+} */
+
+/* .circle{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.circle1{
+    background: red;
+    animation-name: move;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: 3;
+    animation-direction: alternate;
+    animation-fill-mode: forwards;
+    animation-delay: 2s;
+}
+
+.circle2{
+    background: green;
+    animation-name: move;
+    animation-duration: 4s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 3;
+    animation-direction: alternate;
+    animation-fill-mode: backwards;
+    animation-delay: 3s;
+} */
+
+/* @keyframes move {
+    0%{
+        opacity: 0;
+        transform: scale(0);
+    }
+    40%{
+        opacity: 0.8;
+        transform: scale(1.2);
+    }
+    65%{
+        opacity: 1;
+        transform: scale(1) translate(500px);
+    }
+    100%{
+        background: blue;
+        transform: translate(900px);
+    }
+} */
+/* .carousel{
+    display: flex;
+    flex-direction: column;
+    animation: carousel linear 20s infinite;
+}
+
+.carousel__wrapper{
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+}
+.carousel__item{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+
+}
+@keyframes carousel{
+    from{
+        transform: translateY(0);
+    }
+    to{
+        transform: translateY(-1600px);
+    }
+}
+
+.carousel__wrapper:hover .carousel{
+    animation-play-state: paused;
+} */
+
+.start{
+    height: 40px;
+    width: 60px;
+    font-size: 18px;
+    background-color: rgb(241, 132, 104);
+    color: azure;
+    border: 2px solid rgb(194, 72, 51);
+    border-radius: 10px;
+}
+.start:hover{
+    background-color: rgb(189, 102, 80);
+    border: 2px solid rgb(167, 62, 43);
+    color: rgb(187, 187, 187);
+}
+
+.barabashka{
+    animation: walking linear 10s;
+}
+/* svg:hover .barabashka{
+    animation-play-state: running;
+} */
+
+@keyframes walking{
+    0%{
+        transform: translateX(0) scale(1) ;
+    }
+    50%{
+        transform: translateX(400px) scale(0.8) ;
+    }
+    100%{
+        transform: translateX(800px) scale(0.6) ;
+    }
+}
